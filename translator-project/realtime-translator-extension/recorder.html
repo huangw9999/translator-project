@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>Recorder</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+      background: #f7f7f7;
+    }
+
+    .wrap {
+      max-width: 720px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .row {
+      margin-bottom: 12px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    button {
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+
+    #status {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 12px;
+    }
+
+    #log {
+      background: #fafafa;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 120px;
+      white-space: pre-wrap;
+      font-size: 13px;
+    }
+
+    .hint {
+      color: #666;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>实时翻译录音页</h1>
+
+    <div id="status">状态：未开始</div>
+
+    <div class="row hint">
+      请先确认本地假后端已启动：ws://127.0.0.1:8787
+    </div>
+
+    <div class="buttons">
+      <button id="startBtn">开始录音</button>
+      <button id="stopBtn">停止录音</button>
+    </div>
+
+    <div id="log"></div>
+  </div>
+
+  <script src="recorder.js"></script>
+</body>
+</html>
